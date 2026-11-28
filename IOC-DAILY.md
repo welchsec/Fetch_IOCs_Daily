@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** November 27, 2026  
-> **Updated:** November 27, 2026 at 18:29 UTC  
+> **Date:** November 28, 2026  
+> **Updated:** November 28, 2026 at 17:13 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `http://n8turz.s3.us-east-1.amazonaws.com/ctgdctopacg/index.html?phone=050-3097-5761%3E` |
-| `https://oook1-x7x-uvql-09gdb-06-10-2026-aa.pages.dev/` |
-| `http://n5ezo-a6z-37dj-wyhsv-12-10-2026-aa.pages.dev/` |
-| `https://urch-project.previewship.net/#a.b@c` |
-| `https://6s8.aolade.cn/` |
-| `https://gea.aolade.cn/` |
-| `https://shopee1647.blogspot.com/` |
-| `https://u.gy/www-roblox-com-user-125551219125-profile` |
-| `http://metamsk-login-io.wasmer.app/` |
-| `http://trezor-suite-eng-sushi.wasmer.app/` |
-| `http://desktop-en-ledgeir-po.pages.dev/` |
-| `http://brige-traezor-io.pages.dev/` |
-| `http://matumasklogie.gitbook.io/us` |
-| `https://roblox.com.sy/users/1216258294/profile` |
-| `https://hizliyapiyoruzherseyi.duckdns.org/` |
-| `https://drainage-possess-unavailable-focal.trycloudflare.com/` |
-| `http://jsbe.lat/` |
-| `http://zweb-new-mail-adm.vercel.app/` |
-| `https://1v2wj-ud2-nchy-26kds-08-10-2026-aa.pages.dev/` |
-| `http://www.roblox.ly/users/8795648614/profile/` |
+| `http://qavzuni-mpt-felmero-r4k7xa852.pages.dev/` |
+| `https://robinhoodlogixrobin.gitbook.io/` |
+| `https://site-4hlbnzwqd.godaddysites.com/` |
+| `http://web.btzyw.com/` |
+| `http://regis43pichin2026tbs11-17td6543.vercel.app/` |
+| `http://ads-nine-alpha.vercel.app/` |
+| `https://lunfeni-mpt-qazvaro-p9d3me72.pages.dev/` |
+| `http://instagramsupporte.vercel.app/` |
+| `http://ads-y3xc.vercel.app/` |
+| `https://ads-6svy.vercel.app/` |
+| `http://flexenisdabest.github.io/` |
+| `http://abt3ert-6.burdetteskylar557onj2.workers.dev/` |
+| `https://www.policysupportverified.my/` |
+| `https://ads-kcye.vercel.app/` |
+| `https://substantiating-accuracy-7513.s2472-4ac.workers.dev/` |
+| `http://ifps62-gs6wnhkhx-arcadawebapps2.vercel.app/` |
+| `https://ads-6mgu.vercel.app/` |
+| `http://ads-c3yv.vercel.app/` |
+| `http://ads-v19l.vercel.app/` |
+| `http://qualification-excellence-a87f.s2447.workers.dev/` |
 
 ---
 
