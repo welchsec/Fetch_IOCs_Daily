@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** November 29, 2026  
-> **Updated:** November 29, 2026 at 17:12 UTC  
+> **Date:** November 30, 2026  
+> **Updated:** November 30, 2026 at 21:42 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://supplemental-steps-cf49.abubakari-kalinyi23.workers.dev/career_journal/` |
-| `https://meta-meluno-biz-dakaro-zupaki.pages.dev/rtyu-iopj-qewr-thjm?welcome=882839591571314&idnp=882839591571314&name_idnp=CTECH%20Technology%20Servicesappeals%2Fsubmit-appeal-form%2Freturn%2F` |
-| `https://qualification-attainment-baee.s2446-8c1.workers.dev/analysis_workspace/` |
-| `https://www.roblox.com.kz/users/702643930/profile` |
-| `https://correction-review-f66c.s2497.workers.dev/analysis_workspace` |
-| `https://ads-policy-warning-dashboard.pages.dev/appeals/submit-appeal-form/return/` |
-| `https://qenmero-mpt-fuzqelo-h4d9ka71.pages.dev/appeals/submit-appeal-form/return/` |
-| `https://approval-excellence-ab15.s2450-690.workers.dev/analysis_workspace/` |
-| `https://selliue-3ae-12.odakeegan74330j2.workers.dev/facebook.com-1024553743?hl=en` |
-| `https://1amk1amna.pages.dev/` |
-| `https://selliue-3ae-6.odakeegan74330j2.workers.dev/facebook.com-1024553743?hl=en` |
-| `https://toolkit-collection-bec5.3512064.workers.dev/Advertising_Appeal_Atlas/` |
-| `https://xenluro-mpt-qunzari-r5x7ka63.pages.dev/appeals/submit-appeal-form/return/` |
-| `https://fog-computing.pages.dev/appeals/submit-appeal-form/return/` |
-| `https://melrox-sinter-biz-darvik-gelvon-sp7ct12.pages.dev/appeals/submit-appeal-form/return/` |
-| `https://widgets-media-c3ac.s2868.workers.dev/Honest_Review_Guide/` |
-| `https://qualification-criterion-64c4.s2446-8c1.workers.dev/analysis_workspace/` |
-| `https://qualification-prestige-45e2.s2447.workers.dev/analysis_workspace/` |
-| `https://meta-element-4yw.pages.dev/appeals/submit-appeal-form/return/` |
-| `https://substantiating-accuracy-7513.s2472-4ac.workers.dev/Reconcile_Resource_Allocations/` |
+| `https://kie3ei-5.lulitagood544305gw10tr7g.workers.dev/` |
+| `http://kie3ei-7.lulitagood544305gw10tr7g.workers.dev/` |
+| `https://kie3ei-13.lulitagood544305gw10tr7g.workers.dev/` |
+| `https://ktp3ze-5.innapreston544306gwtjh64s.workers.dev/` |
+| `https://q1zjz-6lnmi2-xn9-yr4c-hapuo.pages.dev/` |
+| `http://sp5ct12-kelvuno-biz.pages.dev/` |
+| `https://sp5ct12-ranzelo-biz-2k7.pages.dev/` |
+| `http://sp5ct12-lumkuni-biz.pages.dev/` |
+| `http://sp5ct12-kulvako-biz.pages.dev/` |
+| `https://sp5ct12-kelmako-biz.pages.dev/` |
+| `http://sp5ct12-dorvuni-biz.pages.dev/` |
+| `https://sp5ct12-zavmelo-biz.pages.dev/` |
+| `http://sp5ct12-zolmavi-biz.pages.dev/` |
+| `http://sp5ct12-kormelo-biz.pages.dev/` |
+| `https://sp5ct12-lormeko-biz.pages.dev/` |
+| `https://instagram-clone-simple.vercel.app/` |
+| `http://sp5ct12-zavkelo-biz.pages.dev/` |
+| `https://sp5ct12-lumkori-biz.pages.dev/` |
+| `http://sp5ct12-velmuko-biz.pages.dev/` |
+| `https://sp5ct12-vazmero-biz.pages.dev/` |
 
 ---
 
