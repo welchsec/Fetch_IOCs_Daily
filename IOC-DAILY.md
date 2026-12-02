@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** November 30, 2026  
-> **Updated:** November 30, 2026 at 21:42 UTC  
+> **Date:** December 02, 2026  
+> **Updated:** December 02, 2026 at 06:11 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://kie3ei-5.lulitagood544305gw10tr7g.workers.dev/` |
-| `http://kie3ei-7.lulitagood544305gw10tr7g.workers.dev/` |
-| `https://kie3ei-13.lulitagood544305gw10tr7g.workers.dev/` |
-| `https://ktp3ze-5.innapreston544306gwtjh64s.workers.dev/` |
-| `https://q1zjz-6lnmi2-xn9-yr4c-hapuo.pages.dev/` |
-| `http://sp5ct12-kelvuno-biz.pages.dev/` |
-| `https://sp5ct12-ranzelo-biz-2k7.pages.dev/` |
-| `http://sp5ct12-lumkuni-biz.pages.dev/` |
-| `http://sp5ct12-kulvako-biz.pages.dev/` |
-| `https://sp5ct12-kelmako-biz.pages.dev/` |
-| `http://sp5ct12-dorvuni-biz.pages.dev/` |
-| `https://sp5ct12-zavmelo-biz.pages.dev/` |
-| `http://sp5ct12-zolmavi-biz.pages.dev/` |
-| `http://sp5ct12-kormelo-biz.pages.dev/` |
-| `https://sp5ct12-lormeko-biz.pages.dev/` |
-| `https://instagram-clone-simple.vercel.app/` |
-| `http://sp5ct12-zavkelo-biz.pages.dev/` |
-| `https://sp5ct12-lumkori-biz.pages.dev/` |
-| `http://sp5ct12-velmuko-biz.pages.dev/` |
-| `https://sp5ct12-vazmero-biz.pages.dev/` |
+| `https://cairo-ledger-industrial.pages.dev/` |
+| `https://www.twomensnap.com/Korea.html#aret@6641e8c72bb9b8e28682e28524a2a0dfbe57.net` |
+| `https://gemnimlogmn.gitbook.io/` |
+| `https://www.roblox.com.ss/users/6714926237/profile` |
+| `https://u.gy/www-roblox-com-users-4968273821-profile` |
+| `https://dolphin-apppp-9pg7m.ondigitalocean.app/` |
+| `https://mj8523.craftum.io/` |
+| `https://sfjackets.com/admin/azoz/azoz/log.php?uid=user_6b0f4e20a0eb35.80894367` |
+| `https://rcill.com/?rid=pfbDvSJ` |
+| `https://lighthearted-banoffee-8c77d0.netlify.app/` |
+| `https://tetriorebite.pages.dev/` |
+| `http://to.lk/vGEKZo` |
+| `https://www.roblox.ly/users/7116333505/profile` |
+| `http://stored.steamcommunite.com/profile/76561116233252110/` |
+| `https://recovery.cibccaribbeanmiles.com/#/v1/resetPassword/JDJhJDEwJGVtYkprZEZSSm1HTDlMcEk3U09ReHVDa2VKN1NSU2ZxUUVhU0ZSalhEQWtlL0ZIZ05XbXVp/16/en` |
+| `https://bikinihostelcafebeergardenadultsonly.hostel.town/` |
+| `http://obocjway30p-y9da7k4-8912655842-kouuiniiq.pages.dev/` |
+| `http://j0m6b-z7f-q1ki-frhxl-20-11-2026-aa.pages.dev/` |
+| `http://oygzq-tsn-u8dm-jk1or-20-11-2026-aa.pages.dev/` |
+| `https://mhbkt24zgo-xwldg81lsi-0e2f6a-xwq24c.pages.dev/` |
 
 ---
 
