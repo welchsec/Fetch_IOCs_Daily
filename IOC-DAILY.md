@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 03, 2026  
-> **Updated:** December 03, 2026 at 10:43 UTC  
+> **Date:** December 04, 2026  
+> **Updated:** December 04, 2026 at 17:28 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `http://roblox.ly/communities/1371631068/xias-hood` |
-| `https://wvvw--roblox.com/users/703448677/profile` |
-| `https://apps-talktalk-co-uk-appsuite.framer.ai/` |
-| `https://security-server-stat-e8il.bolt.host/` |
-| `http://cerozai.lol/` |
-| `http://cof-ddrp-t4u-q84uo-fzxxy.pages.dev/` |
-| `https://mongo-db-amazon-clone-w1eu.vercel.app/` |
-| `http://www.mongo-db-amazon-clone-w1eu.vercel.app/` |
-| `https://inicio-anular-solicitud.lxi.be/` |
-| `https://powered.steamcommunite.com/profile/76561116233252110` |
-| `https://nvidia-global-head.us-sea-1.linodeobjects.com/index.html` |
-| `https://magazines-vehicles-url-silver.trycloudflare.com/` |
-| `https://mtmskchrpmxtnsion.gitbook.io/` |
-| `http://www.softbanana.online/Norwesco/nor.html` |
-| `https://spotifypremiumm.com.in/` |
-| `https://www.roblox.com.ss/games/127764019442807/Fame-20?privateServerLinkCode=44971076919986586143681178530162` |
-| `https://olx.pl-oferta8219319391.sbs/boss-kurtka-zimowa-meska/1` |
-| `https://olx.pl-oferta8219319391.sbs/karta-graficzna-geforce-rtx-3060/1` |
-| `https://netflix-clone-ahpn.vercel.app/latest` |
-| `http://utfgg-e5d-gnf6-a2s6n-22-11-2026-aa.pages.dev/` |
+| `http://gwsncz.top/` |
+| `https://erlval-sas.com/cloud/q/1674/` |
+| `https://mydpd.mpwjs.cc/track-ch` |
+| `https://de6060.craftum.io/` |
+| `http://whiskey-md-site-b544cfdc.pages.dev/` |
+| `http://ceroaeroi.help/` |
+| `https://stalwart-bienenstitch-4b3b5f.netlify.app/` |
+| `http://abcvf13-17.myrtieblanca7ui6547ig9.workers.dev/` |
+| `http://docx.amplify.app/` |
+| `https://zelmorquandralis-qelbravexonium-nexplaventhis-zorath.pages.dev/` |
+| `http://ifps62-1gso2ip5h-arcadawebapps2.vercel.app/` |
+| `http://resplendent-moxie-634ae9.netlify.app/` |
+| `http://info-pemenang88.blogspot.com/` |
+| `http://d4n4gr4r1skonfliemasl.pages.dev/robots.txt` |
+| `http://id1038.media-agency-manage.com/` |
+| `http://onlineepaiy.weebly.com/` |
+| `http://3888-20260612.36503888.com/` |
+| `http://public-desktop-sso.square.site/` |
+| `http://0365tt.com/fish/172` |
+| `http://xflnitycomcast.weeblysite.com/` |
 
 ---
 
