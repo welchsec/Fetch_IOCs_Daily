@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 04, 2026  
-> **Updated:** December 04, 2026 at 17:28 UTC  
+> **Date:** December 05, 2026  
+> **Updated:** December 05, 2026 at 17:32 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `http://gwsncz.top/` |
-| `https://erlval-sas.com/cloud/q/1674/` |
-| `https://mydpd.mpwjs.cc/track-ch` |
-| `https://de6060.craftum.io/` |
-| `http://whiskey-md-site-b544cfdc.pages.dev/` |
-| `http://ceroaeroi.help/` |
-| `https://stalwart-bienenstitch-4b3b5f.netlify.app/` |
-| `http://abcvf13-17.myrtieblanca7ui6547ig9.workers.dev/` |
-| `http://docx.amplify.app/` |
-| `https://zelmorquandralis-qelbravexonium-nexplaventhis-zorath.pages.dev/` |
-| `http://ifps62-1gso2ip5h-arcadawebapps2.vercel.app/` |
-| `http://resplendent-moxie-634ae9.netlify.app/` |
-| `http://info-pemenang88.blogspot.com/` |
-| `http://d4n4gr4r1skonfliemasl.pages.dev/robots.txt` |
-| `http://id1038.media-agency-manage.com/` |
-| `http://onlineepaiy.weebly.com/` |
-| `http://3888-20260612.36503888.com/` |
-| `http://public-desktop-sso.square.site/` |
-| `http://0365tt.com/fish/172` |
-| `http://xflnitycomcast.weeblysite.com/` |
+| `http://www.bancol-three.vercel.app/` |
+| `http://pgslot-truewallet-official.pages.dev/` |
+| `https://infosec.fit/?r=e6651b65-7ac3-45de-871f-ec6f22e70219&rg=eu` |
+| `https://accounts.zoriveli.com/fl/SV9aLQ/SLEaMVILOZ?continue=https%3A%2F%2Faccounts.zoriveli.com%2F&followup=https%3A%2F%2Faccounts.zoriveli.com%2F&flowEntry=ServiceLogin&flowName=GlifWebSignIn&dsh=S3751726892%3A1796471282761980` |
+| `https://accounts.zoriveli.com/` |
+| `http://bybitr.top/` |
+| `http://a32tr-2.aidalarue80y544ils3.workers.dev/` |
+| `http://abc45-20.colemancarlo418htj2.workers.dev/` |
+| `https://whastsaqq.com/` |
+| `http://www.messenger-clone-mocha.vercel.app/` |
+| `http://4f8mi-wkf-7qtr-yww4o-02122026-aa.pages.dev/` |
+| `https://stalwart-duckanoo-51434b.netlify.app/` |
+| `http://xcjkw3ehuidc-sdjgdv8wejhzxcwa21xz.vercel.app/` |
+| `https://messenger-clone-mocha.vercel.app/` |
+| `http://messenger-clone-mu.vercel.app/` |
+| `https://go6739.craftum.io/` |
+| `http://jaiminijain.github.io/netflix` |
+| `http://gleaming-madeleine-7d87cd.netlify.app/` |
+| `http://m.105655999.com/` |
+| `http://m.1086ss.com/` |
 
 ---
 
