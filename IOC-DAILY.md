@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 06, 2026  
-> **Updated:** December 06, 2026 at 17:29 UTC  
+> **Date:** December 07, 2026  
+> **Updated:** December 07, 2026 at 22:09 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `http://rivaldi-21.github.io/Gallery-With-Netflix-style` |
-| `https://ar3it-2.alanachampagne614336gw2bt4xa.workers.dev/` |
-| `https://checkpoins-16.coralbraswell614340gwzj3xpn-899.workers.dev/` |
-| `http://ar3it-20.alanachampagne614336gw2bt4xa.workers.dev/` |
-| `https://vmi3799558.contaboserver.net/fix/sen/rena/msg.php` |
-| `https://tr.ee/l9sDCJ` |
-| `http://e3rtgb-7.sigmundmaggie4x0909ieg9.workers.dev/` |
-| `http://checkpoins-8.evonnemoss614337gwsswx5l.workers.dev/` |
-| `https://ar3it-19.alanachampagne614336gw2bt4xa.workers.dev/` |
-| `http://www.477819.com/` |
-| `https://skm8f-rzi-6wdx-3t465-05122026-hh.pages.dev/` |
-| `https://egh9n-ztp-bcdp-7rank-05122026-hh.pages.dev/` |
-| `http://ifps62-4x6kjfij0-arcadawebapps2.vercel.app/` |
-| `http://yeqyo-aiu-g912-vr9um-05122026-hh.pages.dev/` |
-| `http://instagram5.vercel.app/` |
-| `https://instagramloginsignup.vercel.app/` |
-| `https://instagram3.vercel.app/` |
-| `http://vcixr-wor-eu5n-1pmyc-05122026-hh.pages.dev/` |
-| `http://5tn75-epk-af9g-46t62-05122026-hh.pages.dev/` |
-| `http://0x9bc-djc-3plm-6ayiu-05122026-hh.pages.dev/` |
+| `http://rw2759.craftum.io/` |
+| `https://instagram-2-0-chibokaxavier.vercel.app/` |
+| `https://u.gy/www-roblox-com-user-41213422125-profile` |
+| `https://checkpoins-8.masonlailad1z419ocd1.workers.dev/` |
+| `https://facebook-support-secure.vercel.app/` |
+| `https://www.facebook-support-secure.vercel.app/` |
+| `http://kavlumo-zulmero-vemkari.pages.dev/` |
+| `https://verde-country-webster-strike.trycloudflare.com/` |
+| `http://whhaattss.blogspot.com/` |
+| `http://www.whhaattss.blogspot.com/` |
+| `http://to.lk/mwvNRJ` |
+| `https://axa6.misbeneficiosaxa.com/` |
+| `http://id1002.business-manage-agency.com/` |
+| `http://coinbase-btc-15m-demo.pages.dev/` |
+| `https://threestarcrm.com/oct8/pui/boxMrenewal.php?rand=13InboxLightaspxn.1774256418&fid.4.1252899642&fid=1&fav.1&rand.13InboxLight.aspxn.1774256418&fid.1252899642&fid.1&fav.1&email=&.rand=13InboxLight.aspx?n=1774256418&fid=4#n=1252899642&fid=1&fav=1'%20%3E` |
+| `https://threestarcrm.com/oct8/pui/index.php?email=` |
+| `http://xcgfggf444.weebly.com/` |
+| `https://digitalgift.criticalsatellites.com/method1/email.html` |
+| `http://coinbase-signin.firebaseapp.com/` |
+| `http://moringafamily.com/index.html` |
 
 ---
 
