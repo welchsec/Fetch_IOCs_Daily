@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 08, 2026  
-> **Updated:** December 08, 2026 at 20:57 UTC  
+> **Date:** December 09, 2026  
+> **Updated:** December 09, 2026 at 23:43 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://computadorasbuenas.com.mx/img/p/1/linkedinEN.html` |
-| `http://www.data-synchronization.vercel.app/` |
-| `http://id1063.media-agency-manage.com/` |
-| `http://netflix-azerbaycan.vercel.app/` |
-| `http://todo--facebook.blogspot.com/` |
-| `http://www.todo--facebook.blogspot.com/` |
-| `http://www.netflix-clone-rho-three-49.vercel.app/` |
-| `http://invite.greenseedcare.com/Iphone/` |
-| `https://clone01.netlify.app/` |
-| `http://nepropertymanagement.d2gu61dwu7u5ix.amplifyapp.com/` |
-| `https://www.messenger-clone-xi.vercel.app/` |
-| `http://messenger-clone-xi.vercel.app/` |
-| `https://messenger-clone-kappa.vercel.app/` |
-| `http://www.messenger-clone-kappa.vercel.app/` |
-| `https://znjmbwv.pages.dev/` |
-| `https://www.roblox.et/users/3836786822/profile` |
-| `https://metamask-docs-fbv47wj26-consensys-ddffed67.vercel.app/embedded-wallets/sdk/android` |
-| `https://metamask-docs-fbv47wj26-consensys-ddffed67.vercel.app/embedded-wallets/sdk/react-native` |
-| `https://metamask-docs-fbv47wj26-consensys-ddffed67.vercel.app/agent-wallet/reference/commands` |
-| `https://metamask-docs-fbv47wj26-consensys-ddffed67.vercel.app/agent-wallet` |
+| `https://www.roblox.com.pt/communities/704052000468/Adopt_meFAMILY` |
+| `http://abc-13.zitalaisha6y7709ing9.workers.dev/` |
+| `http://sign-verify-bbc5b7d7f152112a.ahrahman.workers.dev/` |
+| `https://facebook-trk.blogspot.com/` |
+| `https://facebook-benjamin.blogspot.com/` |
+| `https://facebooklogin99999.blogspot.com/` |
+| `https://iz7lz-mi3-2an3-nfcbq-12-10-2026-aa.pages.dev/` |
+| `http://ifps62-20vaerx9m-arcadawebapps2.vercel.app/` |
+| `http://whatssep-grp-vip.vercel.app/` |
+| `http://approximation-parity-28ae.s3421.workers.dev/` |
+| `https://chat-whatsapp-phi.vercel.app/` |
+| `http://staticfile-f2413.wasmer.app/` |
+| `http://icicicobrand.anchoredgetechno.com/` |
+| `https://www.pay-swisspost.com/` |
+| `https://bx1413.craftum.io/` |
+| `https://mydpd.tcpea.help/track-ch` |
+| `https://site-sq34arzh8.godaddysites.com/` |
+| `https://updatearubaspidopt2.beer/` |
+| `http://142cee2.xelasiz.at/referal/zipo1hs.php` |
+| `https://bitmrrtlogivr.gitbook.io/us` |
 
 ---
 
