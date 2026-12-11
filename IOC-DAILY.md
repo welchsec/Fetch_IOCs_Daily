@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 09, 2026  
-> **Updated:** December 09, 2026 at 23:43 UTC  
+> **Date:** December 11, 2026  
+> **Updated:** December 11, 2026 at 02:03 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://www.roblox.com.pt/communities/704052000468/Adopt_meFAMILY` |
-| `http://abc-13.zitalaisha6y7709ing9.workers.dev/` |
-| `http://sign-verify-bbc5b7d7f152112a.ahrahman.workers.dev/` |
-| `https://facebook-trk.blogspot.com/` |
-| `https://facebook-benjamin.blogspot.com/` |
-| `https://facebooklogin99999.blogspot.com/` |
-| `https://iz7lz-mi3-2an3-nfcbq-12-10-2026-aa.pages.dev/` |
-| `http://ifps62-20vaerx9m-arcadawebapps2.vercel.app/` |
-| `http://whatssep-grp-vip.vercel.app/` |
-| `http://approximation-parity-28ae.s3421.workers.dev/` |
-| `https://chat-whatsapp-phi.vercel.app/` |
-| `http://staticfile-f2413.wasmer.app/` |
-| `http://icicicobrand.anchoredgetechno.com/` |
-| `https://www.pay-swisspost.com/` |
-| `https://bx1413.craftum.io/` |
-| `https://mydpd.tcpea.help/track-ch` |
-| `https://site-sq34arzh8.godaddysites.com/` |
-| `https://updatearubaspidopt2.beer/` |
-| `http://142cee2.xelasiz.at/referal/zipo1hs.php` |
-| `https://bitmrrtlogivr.gitbook.io/us` |
+| `https://exoneration-clearance-10ba.s4564.workers.dev/analysis_workspace/` |
+| `https://4824uhi2ds021-sjkfdbbqkw3ugkdjsaerf.vercel.app/case/100081295808699` |
+| `https://okjhgfr.eu.cc/` |
+| `https://nlpscience.ro/find/investmentcapitalsolutions.html` |
+| `https://netflixclone-eight-snowy.vercel.app/` |
+| `https://phising-kenzo.vercel.app/login-fb` |
+| `https://cadmin.krakenexg.cc/` |
+| `https://roblox.com.gr/games/15694891095/CLANS-Combat-Arena?privateServerLinkCode=26676135374151735703107772519650&game_id=15694891095&game_name=CLANS-Combat-Arena` |
+| `https://icloud.re-apple.com/` |
+| `https://4124408638-32pc2vw0lb3-noxbqmcjaj-3cgvge10.pages.dev/` |
+| `https://ledger-dan.pages.dev/fr` |
+| `https://aktiffkan-paylaterzz.pzrk.my.id/` |
+| `https://_wildcard_.austlambco.com/delivery/update/admin.html?eta=delel8@7103c031b2eb6b09eff02b4fb1263a490543.net` |
+| `https://roblox.com.ss/communities/7607774270/zedixclo` |
+| `https://snhobbies.com/CCT/diff.html` |
+| `https://meunomelimpo.org/` |
+| `https://f.digitalmaillane.com/igit/4/9hnd05tCflst6n6hxrC1t8C7t2tl6CgrwCstlC4hCxCq` |
+| `https://roblox.com.et/games/116800853527473/BACKROOMS-Kat-Infection?privateServerLinkCode=67290872946242764815068724158716` |
+| `https://deltawaa.blogspot.com/?erm=off` |
+| `https://deviation-vector-8995.62215479.workers.dev/analysis_workspace/` |
 
 ---
 
