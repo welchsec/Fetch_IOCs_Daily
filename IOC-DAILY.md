@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 14, 2026  
-> **Updated:** December 14, 2026 at 00:12 UTC  
+> **Date:** December 15, 2026  
+> **Updated:** December 15, 2026 at 05:44 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://www.roblox.com.ss/games/120124235577802/NEED-MORE-BADDIES?privateServerLinkCode=26091402563877487668989950564410` |
-| `https://www.jpmorganasset.in/odoo` |
-| `https://www.jpmorganasset.in/web/login?redirect=%2Fodoo%3F` |
-| `https://webproxy.goku8.workers.dev/https:/www.wellsfargo.com/savings-cds` |
-| `https://webproxy.goku8.workers.dev/http:/www.wellsfargo.com/mobile-online-banking/` |
-| `https://redtiger-secure-chase-com.mybcgam.com/web/auth/dashboard` |
-| `http://id3165.business-hub-agency.com/` |
-| `https://shopee-jkt899.blogspot.com/` |
-| `http://www.shopee-jkt899.blogspot.com/` |
-| `https://halaalldomain17.vercel.app/` |
-| `https://www.roblox.com.pt/games/107778070777162/Steal-An-Egg?privateServerLinkCode=18943631266498104465298630343168` |
-| `https://g5.lu/hayrc` |
-| `https://reconsideration-perspective-af8b.s3397.workers.dev/Verify_Resource_Accessibility/` |
-| `https://blackdasblacknalu.netlify.app/` |
-| `https://othmanalazizi.github.io/sup_inislagram/` |
-| `http://www.xfinitywebslogin.weebly.com/` |
-| `https://m.5157444.com/` |
-| `https://rbcode.net/v/4fcee924101186b582f85c7a4d112a19` |
-| `https://robloxcomfe.netlify.app/` |
-| `http://credolifesciences.com/web/page.html%23galio@a985d3dc4b586fb8db55a0e95d66e008172a.com` |
+| `https://www.roblox.com.ss/users/5631674616/profile` |
+| `https://webproxy.goku8.workers.dev/https://www.wellsfargo.com/checking/product-selector/` |
+| `http://excadmin.citi0662.cc/` |
+| `https://spotify-clone-8jo.pages.dev/` |
+| `https://choto.co/lw3ge5id` |
+| `https://choto.co/qfxqhldu` |
+| `https://deviantart.7653738.cfd/207081980` |
+| `https://deviantart.7653738.cfd/261938133` |
+| `https://www.roblox.com.ss/users/2890962043/profile` |
+| `https://airbnb-housing.vercel.app/?_rsc=1r34m` |
+| `https://steam-store.two.proxy.gamesauce.cn/` |
+| `http://redtiger-www-americanexpress-com.mybcgam.com/en-us/company/supplier-management/?inav=en_us_footer_additional_information_supplier_code_of_conduct` |
+| `http://mailservicexfinity-102196.weeblysite.com/` |
+| `https://redtiger-www-americanexpress-com.mybcgam.com/mx/` |
+| `https://redtiger-www-americanexpress-com.mybcgam.com/mexico/` |
+| `https://redtiger-www-americanexpress-com.mybcgam.com/es-mx/` |
+| `https://qomirel.shop/ric/index.html` |
+| `https://www.roblox.ly/users/5722664630/profile` |
+| `http://maildes45.weebly.com/` |
+| `http://www.sistemsportmxxnw.gt.tc/` |
 
 ---
 
