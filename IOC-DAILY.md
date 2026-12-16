@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 15, 2026  
-> **Updated:** December 15, 2026 at 05:44 UTC  
+> **Date:** December 16, 2026  
+> **Updated:** December 16, 2026 at 03:57 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://www.roblox.com.ss/users/5631674616/profile` |
-| `https://webproxy.goku8.workers.dev/https://www.wellsfargo.com/checking/product-selector/` |
-| `http://excadmin.citi0662.cc/` |
-| `https://spotify-clone-8jo.pages.dev/` |
-| `https://choto.co/lw3ge5id` |
-| `https://choto.co/qfxqhldu` |
-| `https://deviantart.7653738.cfd/207081980` |
-| `https://deviantart.7653738.cfd/261938133` |
-| `https://www.roblox.com.ss/users/2890962043/profile` |
-| `https://airbnb-housing.vercel.app/?_rsc=1r34m` |
-| `https://steam-store.two.proxy.gamesauce.cn/` |
-| `http://redtiger-www-americanexpress-com.mybcgam.com/en-us/company/supplier-management/?inav=en_us_footer_additional_information_supplier_code_of_conduct` |
-| `http://mailservicexfinity-102196.weeblysite.com/` |
-| `https://redtiger-www-americanexpress-com.mybcgam.com/mx/` |
-| `https://redtiger-www-americanexpress-com.mybcgam.com/mexico/` |
-| `https://redtiger-www-americanexpress-com.mybcgam.com/es-mx/` |
-| `https://qomirel.shop/ric/index.html` |
-| `https://www.roblox.ly/users/5722664630/profile` |
-| `http://maildes45.weebly.com/` |
-| `http://www.sistemsportmxxnw.gt.tc/` |
+| `http://sp5ct12-lurvako-biz-528.pages.dev/` |
+| `http://04x5w-808-kwnz-qgolu-10-10-2026-hh.pages.dev/` |
+| `https://www.roblox.com.ss/users/2659386004/profile` |
+| `http://mavluko-zervani-dazkori-cu.pages.dev/` |
+| `http://odontoprev.weebly.com/` |
+| `https://wvvwroblox.com/share?code=2698545e0694bd649efc46286dda0c40&type=Server` |
+| `https://www.roblox.com.ss/games/13831863192/Neko-Infection?privateServerLinkCode=67290872946242764815068724158716` |
+| `https://u.gy/tbQI5w` |
+| `https://img05.t9.workers.dev/` |
+| `https://www.age.citi0662.cc/` |
+| `http://g4j0k-mjc-tk6j-ewfl0-12-10-2026-hh.pages.dev/` |
+| `http://kervlori-mavzuko-cu12.pages.dev/` |
+| `https://discord.hcap.wtf/` |
+| `https://www.roblox.com.ss/communities/7756355221/SsClothes#!/about` |
+| `https://call-ledger-20v.pages.dev/` |
+| `https://prime-regulierung.myvnc.com/` |
+| `https://kals-chlodwigsemicubvb.pages.dev/help/contact/41422158752597appeals/submit-appeal-form/return/` |
+| `https://sp12ct-vazsel-biz-kermor-fraldik.pages.dev/appeals/submit-appeal-form/return/` |
+| `https://hakanackgz.github.io/amazon-clone/` |
+| `https://startuzo-wub.gitbook.io/us` |
 
 ---
 
