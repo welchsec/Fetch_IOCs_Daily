@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
 > **Date:** December 16, 2026  
-> **Updated:** December 16, 2026 at 03:57 UTC  
+> **Updated:** December 16, 2026 at 19:10 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `http://sp5ct12-lurvako-biz-528.pages.dev/` |
-| `http://04x5w-808-kwnz-qgolu-10-10-2026-hh.pages.dev/` |
-| `https://www.roblox.com.ss/users/2659386004/profile` |
-| `http://mavluko-zervani-dazkori-cu.pages.dev/` |
-| `http://odontoprev.weebly.com/` |
-| `https://wvvwroblox.com/share?code=2698545e0694bd649efc46286dda0c40&type=Server` |
-| `https://www.roblox.com.ss/games/13831863192/Neko-Infection?privateServerLinkCode=67290872946242764815068724158716` |
-| `https://u.gy/tbQI5w` |
-| `https://img05.t9.workers.dev/` |
-| `https://www.age.citi0662.cc/` |
-| `http://g4j0k-mjc-tk6j-ewfl0-12-10-2026-hh.pages.dev/` |
-| `http://kervlori-mavzuko-cu12.pages.dev/` |
-| `https://discord.hcap.wtf/` |
-| `https://www.roblox.com.ss/communities/7756355221/SsClothes#!/about` |
-| `https://call-ledger-20v.pages.dev/` |
-| `https://prime-regulierung.myvnc.com/` |
-| `https://kals-chlodwigsemicubvb.pages.dev/help/contact/41422158752597appeals/submit-appeal-form/return/` |
-| `https://sp12ct-vazsel-biz-kermor-fraldik.pages.dev/appeals/submit-appeal-form/return/` |
-| `https://hakanackgz.github.io/amazon-clone/` |
-| `https://startuzo-wub.gitbook.io/us` |
+| `https://neew-recoovery.id-id.net/P4` |
+| `https://neew-recoovery.id-id.net/P4/Proses1.php` |
+| `https://neew-recoovery.id-id.net/P4/Proses2.php` |
+| `https://neew-recoovery.id-id.net/P4/Cadangan.php` |
+| `https://neew-recoovery.id-id.net/P4/Done.php` |
+| `https://www.roblox.com.ss/users/8826134063/profile` |
+| `https://dorkari-velzuko-zermani.pages.dev/` |
+| `https://st-remservice.ru/apeasy` |
+| `https://dazkelo-velzari-cu12.pages.dev/` |
+| `https://mydpd.opzhm.help/track-ch` |
+| `http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/stores/page/8065B440-8FF1-4136-9D76-2252F86AE3F4` |
+| `https://realloginfacebook.blogspot.com/` |
+| `http://www.realloginfacebook.blogspot.com/` |
+| `http://api.sxmyvip.com/` |
+| `https://f005.backblazeb2.com/file/007473002/index.html` |
+| `https://046928845170-4307434-igtpvxu-lw2r1qzmwmm7-npvoyt1x4gn4.pages.dev/` |
+| `http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/stores/page/6CB84381-6174-4614-8296-D569DCC03BF8` |
+| `http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/Best-Sellers-Health-Household-Personal-Care-Products/zgbs/hpc/3777891/ref=zg_bs_nav_hpc_1_120225718011` |
+| `https://security-server-stat-l4xl.bolt.host/` |
+| `https://www.shopee1184.blogspot.com/` |
 
 ---
 
