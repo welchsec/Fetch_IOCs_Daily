@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 16, 2026  
-> **Updated:** December 16, 2026 at 19:10 UTC  
+> **Date:** December 17, 2026  
+> **Updated:** December 17, 2026 at 15:26 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://neew-recoovery.id-id.net/P4` |
-| `https://neew-recoovery.id-id.net/P4/Proses1.php` |
-| `https://neew-recoovery.id-id.net/P4/Proses2.php` |
-| `https://neew-recoovery.id-id.net/P4/Cadangan.php` |
-| `https://neew-recoovery.id-id.net/P4/Done.php` |
-| `https://www.roblox.com.ss/users/8826134063/profile` |
-| `https://dorkari-velzuko-zermani.pages.dev/` |
-| `https://st-remservice.ru/apeasy` |
-| `https://dazkelo-velzari-cu12.pages.dev/` |
-| `https://mydpd.opzhm.help/track-ch` |
-| `http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/stores/page/8065B440-8FF1-4136-9D76-2252F86AE3F4` |
-| `https://realloginfacebook.blogspot.com/` |
-| `http://www.realloginfacebook.blogspot.com/` |
-| `http://api.sxmyvip.com/` |
-| `https://f005.backblazeb2.com/file/007473002/index.html` |
-| `https://046928845170-4307434-igtpvxu-lw2r1qzmwmm7-npvoyt1x4gn4.pages.dev/` |
-| `http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/stores/page/6CB84381-6174-4614-8296-D569DCC03BF8` |
-| `http://17a39c34-e2bd-4eb4-8f4f-4a1d2f7496e5.atarimworker.dev/Best-Sellers-Health-Household-Personal-Care-Products/zgbs/hpc/3777891/ref=zg_bs_nav_hpc_1_120225718011` |
-| `https://security-server-stat-l4xl.bolt.host/` |
-| `https://www.shopee1184.blogspot.com/` |
+| `https://signin.broker/E.2s-8W0iYO7mg0g?/link?url=d42cf86bz535433d4918f6725dca3821r_348756293` |
+| `https://wwwhg1717.com/index.html` |
+| `https://m365-uni-jena.de/app/UWTbFR8b7CmAXYMFXwwwdK` |
+| `http://whatsapp.my.canvasite.cn/` |
+| `https://undianshopee2024.blogspot.com/?m=1` |
+| `https://sistemadeemissao.com/` |
+| `http://ads30.business-partner-center.com/` |
+| `http://ads24.business-partner-center.com/` |
+| `https://b365z.com/server/php/libs/vendors/OAuth2/ClientAssertionType` |
+| `http://www.mfab.hu/artworks/10478/` |
+| `https://b365z.com/browser/page3.html` |
+| `https://b365z.com/applet` |
+| `http://www.mobilelegendsbangbang.blogspot.com/` |
+| `http://pt-shopee4799.blogspot.com/?m=1` |
+| `https://qenvaro-mpt-zulfani-k6x5pe83.pages.dev/` |
+| `http://ledger-live-desktop.square.site/` |
+| `https://b365z.com/th` |
+| `https://b365z.com/buffer/cuid.php` |
+| `https://reminders-timeline-19a4.62826877.workers.dev/Policy_Violation/` |
+| `https://meta-micro.pages.dev/appeal_form` |
 
 ---
 
