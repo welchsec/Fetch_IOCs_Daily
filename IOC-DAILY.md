@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 17, 2026  
-> **Updated:** December 17, 2026 at 15:26 UTC  
+> **Date:** December 18, 2026  
+> **Updated:** December 18, 2026 at 15:26 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://signin.broker/E.2s-8W0iYO7mg0g?/link?url=d42cf86bz535433d4918f6725dca3821r_348756293` |
-| `https://wwwhg1717.com/index.html` |
-| `https://m365-uni-jena.de/app/UWTbFR8b7CmAXYMFXwwwdK` |
-| `http://whatsapp.my.canvasite.cn/` |
-| `https://undianshopee2024.blogspot.com/?m=1` |
-| `https://sistemadeemissao.com/` |
-| `http://ads30.business-partner-center.com/` |
-| `http://ads24.business-partner-center.com/` |
-| `https://b365z.com/server/php/libs/vendors/OAuth2/ClientAssertionType` |
-| `http://www.mfab.hu/artworks/10478/` |
-| `https://b365z.com/browser/page3.html` |
-| `https://b365z.com/applet` |
-| `http://www.mobilelegendsbangbang.blogspot.com/` |
-| `http://pt-shopee4799.blogspot.com/?m=1` |
-| `https://qenvaro-mpt-zulfani-k6x5pe83.pages.dev/` |
-| `http://ledger-live-desktop.square.site/` |
-| `https://b365z.com/th` |
-| `https://b365z.com/buffer/cuid.php` |
-| `https://reminders-timeline-19a4.62826877.workers.dev/Policy_Violation/` |
-| `https://meta-micro.pages.dev/appeal_form` |
+| `http://endearing-lebkuchen-4bb0b4.netlify.app/` |
+| `https://www.customhousebaptist.org.uk/sbb/` |
+| `https://www.customhousebaptist.org.uk/swiss-pass-sbb/` |
+| `https://www.lovenewham.org.uk/ppppppppeuoeueuoouieoui.html` |
+| `https://www.joyfulkids.org.uk/ppppppueueuoueoiiuoeuoioui.html` |
+| `https://fx6305.craftum.io/` |
+| `https://site-c41d7hcfh.godaddysites.com/` |
+| `http://linktr.ee/Spectrum.user` |
+| `https://spectrum-net-c1893e.webflow.io/` |
+| `https://facebooklende.blogspot.com/` |
+| `http://splendorous-moonbeam-0c78a9.netlify.app/` |
+| `http://pletform-suites.pages.dev/appeals/submit-appeal-form/return` |
+| `https://infoshopee28.blogspot.com/` |
+| `http://joyful-zabaione-afb4a0.netlify.app/` |
+| `https://loginmetamasklogin.gitbook.io/` |
+| `http://rtshome.com/` |
+| `http://ads45.business-partner-center.com/` |
+| `http://store.steampoweredq.com/` |
+| `http://admirable-jelly-4f6704.netlify.app/` |
+| `https://f005.backblazeb2.com/file/ruhggg/SignintoXfinity.html` |
 
 ---
 
