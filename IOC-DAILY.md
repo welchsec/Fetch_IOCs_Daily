@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 18, 2026  
-> **Updated:** December 18, 2026 at 15:26 UTC  
+> **Date:** December 19, 2026  
+> **Updated:** December 19, 2026 at 14:45 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `http://endearing-lebkuchen-4bb0b4.netlify.app/` |
-| `https://www.customhousebaptist.org.uk/sbb/` |
-| `https://www.customhousebaptist.org.uk/swiss-pass-sbb/` |
-| `https://www.lovenewham.org.uk/ppppppppeuoeueuoouieoui.html` |
-| `https://www.joyfulkids.org.uk/ppppppueueuoueoiiuoeuoioui.html` |
-| `https://fx6305.craftum.io/` |
-| `https://site-c41d7hcfh.godaddysites.com/` |
-| `http://linktr.ee/Spectrum.user` |
-| `https://spectrum-net-c1893e.webflow.io/` |
-| `https://facebooklende.blogspot.com/` |
-| `http://splendorous-moonbeam-0c78a9.netlify.app/` |
-| `http://pletform-suites.pages.dev/appeals/submit-appeal-form/return` |
-| `https://infoshopee28.blogspot.com/` |
-| `http://joyful-zabaione-afb4a0.netlify.app/` |
-| `https://loginmetamasklogin.gitbook.io/` |
-| `http://rtshome.com/` |
-| `http://ads45.business-partner-center.com/` |
-| `http://store.steampoweredq.com/` |
-| `http://admirable-jelly-4f6704.netlify.app/` |
-| `https://f005.backblazeb2.com/file/ruhggg/SignintoXfinity.html` |
+| `http://spetrummail.weebly.com/` |
+| `http://id1004.business-partner-platform.com/` |
+| `http://bt-internet-106744.weeblysite.com/` |
+| `http://uranus-725.synology.me/wordpress/wp-includes/spp/sp/redirect/p` |
+| `http://www.comcastxfinity6467.weebly.com/` |
+| `https://mubashiralicp.github.io/opensea-clone` |
+| `https://itannouncements.com.au/?r=9bc61440-ce05-42a1-93b5-0a88ded18145&rg=eu` |
+| `https://49ldk-my2-dl9p-r9ev8-13122026-aa.pages.dev/` |
+| `http://sofiaacastillo.github.io/Netflix-sala5` |
+| `http://admissions.eelouniversity.org/js/made.in.china/membercenter.made-in-china.com/index.html` |
+| `https://sbc-att-updating-sign-in.webflow.io/` |
+| `http://8cw12-p3e-hfws-yg7zw-07122026-aa.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form/return` |
+| `http://www.xfinityjiiiuriur.weebly.com/` |
+| `http://www.serasaonline.vercel.app/` |
+| `https://support-wallet-ledger-live-login-cd-five.vercel.app/ledger%20form/verify.html/` |
+| `https://facebooklogininn.blogspot.com/` |
+| `http://soap.snow-whatsapp-8.com.cn/` |
+| `https://slice.silk-whatsapp-8.com.cn/` |
+| `http://login-iik3100.vercel.app/` |
+| `http://2022eyye.netlify.app/` |
 
 ---
 
