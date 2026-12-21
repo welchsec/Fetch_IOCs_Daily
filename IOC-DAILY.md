@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 20, 2026  
-> **Updated:** December 20, 2026 at 14:54 UTC  
+> **Date:** December 21, 2026  
+> **Updated:** December 21, 2026 at 18:16 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://balkavi-zurmelo-cu20.pages.dev/` |
-| `https://balkumo-ravzari-cu20.pages.dev/` |
-| `https://balkori-vazdumi-cu19.pages.dev/` |
-| `https://balkeri-zumvani-cu19.pages.dev/` |
-| `https://balkumo-zernavi-cu19.pages.dev/` |
-| `https://balkori-zendumo-cu20.pages.dev/` |
-| `http://www.shopee661.blogspot.com/` |
-| `http://roblox.com.ss/communities/3260715211/TelanthricTTD` |
-| `https://accounts-e58773c1.ghapsiingapore.workers.dev/` |
-| `https://undianshopeeramadhan2020.blogspot.com/` |
-| `http://pemenangshopee324.blogspot.com/` |
-| `https://facebook-channel.blogspot.com/` |
-| `https://instagram-login-clone-three.vercel.app/` |
-| `https://www.instagram-login-clone-three.vercel.app/` |
-| `http://faceb00kloginpage.blogspot.com/?m=1` |
-| `https://www.instagram-teal.vercel.app/` |
-| `https://www.instagram-clone-amber.vercel.app/` |
-| `https://instagram-clone-amber.vercel.app/` |
-| `https://rakuview.trade/` |
-| `https://m365.cloud.microsoft.go.fivestarpf.com/?trysignin=0` |
+| `https://www.roblox.com.ss/users/9183729360/profile` |
+| `https://verification-access-center.vercel.app/privacy-center` |
+| `https://verification-access-center.vercel.app/` |
+| `https://verification-control-center.vercel.app/privacy-center` |
+| `http://verification-control-center.vercel.app/` |
+| `https://www.facebook-clone-three-chi.vercel.app/` |
+| `https://verification-review-center.vercel.app/accounts-center` |
+| `https://verification-data-center.vercel.app/accounts-center` |
+| `https://verification-protection-center.vercel.app/accounts-center` |
+| `https://verification-data-center.vercel.app/` |
+| `https://verification-review-center.vercel.app/` |
+| `https://verification-governance-center.vercel.app/accounts-center` |
+| `https://verification-workflow-center.vercel.app/accounts-center` |
+| `https://verification-protection-center.vercel.app/` |
+| `http://travmarn-biz-florvund-skameli.pages.dev/` |
+| `https://verification-governance-center.vercel.app/` |
+| `https://verification-workflow-center.vercel.app/` |
+| `http://profile-verification-center.vercel.app/` |
+| `https://cebcero.top/` |
+| `https://verification-registration-center.vercel.app/accounts-center` |
 
 ---
 
