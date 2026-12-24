@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 23, 2026  
-> **Updated:** December 23, 2026 at 16:02 UTC  
+> **Date:** December 24, 2026  
+> **Updated:** December 24, 2026 at 15:57 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://reyyi58476jlmbnzcas.s3.us-east-2.amazonaws.com/gh8wafzm3hgrtw/en/index.html` |
-| `https://site-58q8vydfd.godaddysites.com/` |
-| `https://www.roblox.com.et/games/120926508889714/eating-rocks-simulator?privateServerLinkCode=29776265187243320540779985243582` |
-| `https://www.roblox.com.pt/communities/295563282319/One-Three-Family` |
-| `https://zorkari-rulmero-mavzelo.pages.dev/` |
-| `https://zermari-mavdoro-velkari.pages.dev/` |
-| `https://zermuko-ravzari-dorkavi.pages.dev/` |
-| `https://zavdoro-kervmari-mavzelo.pages.dev/` |
-| `https://zavluko-mavdoro-velkari.pages.dev/` |
-| `https://ppwoqeuqwhs.blogspot.com/?id=077c0c4e&m=1` |
-| `https://whateep.sbs/` |
-| `https://pcksirlse.top/query/` |
-| `https://vemzari-kulmero-dorkavi.pages.dev/` |
-| `https://velvori-zermari-rulmuko.pages.dev/` |
-| `https://www.my-wame.homes/` |
-| `https://shiv-show.github.io/prac/` |
-| `https://portal.sflclinic.org/?rid=TyR2i16` |
-| `https://ruldoro-kavdani-zavmuko.pages.dev/` |
-| `https://ruldani-kervmari-zavzelo.pages.dev/` |
-| `https://rulmari-zavkari-kervzelo.pages.dev/` |
+| `http://a32tr-2.aidalarue80y544ils3.workers.dev/` |
+| `https://www.facebook-4.blogspot.com/` |
+| `https://u.gy/roblox-com-users-4307842826-profile` |
+| `https://www.roblox.com.et/users/4307842826/profile` |
+| `http://costaegarciaadvogados.com.br/modelo/.well-known/pki-validation/Pearson_Anderson_Ltd_Contract_Document.html` |
+| `http://bwxeanof-lf1g7u7-qt2hf91t-fj3lg1mgkmq-sjcfljqz.pages.dev/` |
+| `http://check-poins-8.daphneyemmaed9359zmd1.workers.dev/` |
+| `http://netflix-clone-ten-xi-99.vercel.app/` |
+| `https://trezorwlthrds.gitbook.io/` |
+| `http://timgig.dpdns.org/` |
+| `http://www.ikonresmi.art/` |
+| `https://netflix-clone-project-10.vercel.app/` |
+| `http://www.netflix-clone-rho-three-49.vercel.app/` |
+| `https://lbserve.com/` |
+| `https://1xlite-25924.pro/` |
+| `https://620842012756-yq7trx2d-4brlqc4cgei-77753942773.pages.dev/` |
+| `https://www.roblox.ss/users/5304785699/profile` |
+| `https://kausalamar.github.io/Netflix-Clone/` |
+| `https://announcements-home-eb2f.62110777-860.workers.dev/overview_library` |
+| `https://user-account-check.vercel.app/login` |
 
 ---
 
