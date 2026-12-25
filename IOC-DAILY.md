@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 24, 2026  
-> **Updated:** December 24, 2026 at 15:57 UTC  
+> **Date:** December 25, 2026  
+> **Updated:** December 25, 2026 at 16:00 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `http://a32tr-2.aidalarue80y544ils3.workers.dev/` |
-| `https://www.facebook-4.blogspot.com/` |
-| `https://u.gy/roblox-com-users-4307842826-profile` |
-| `https://www.roblox.com.et/users/4307842826/profile` |
-| `http://costaegarciaadvogados.com.br/modelo/.well-known/pki-validation/Pearson_Anderson_Ltd_Contract_Document.html` |
-| `http://bwxeanof-lf1g7u7-qt2hf91t-fj3lg1mgkmq-sjcfljqz.pages.dev/` |
-| `http://check-poins-8.daphneyemmaed9359zmd1.workers.dev/` |
-| `http://netflix-clone-ten-xi-99.vercel.app/` |
-| `https://trezorwlthrds.gitbook.io/` |
-| `http://timgig.dpdns.org/` |
-| `http://www.ikonresmi.art/` |
-| `https://netflix-clone-project-10.vercel.app/` |
-| `http://www.netflix-clone-rho-three-49.vercel.app/` |
-| `https://lbserve.com/` |
-| `https://1xlite-25924.pro/` |
-| `https://620842012756-yq7trx2d-4brlqc4cgei-77753942773.pages.dev/` |
-| `https://www.roblox.ss/users/5304785699/profile` |
-| `https://kausalamar.github.io/Netflix-Clone/` |
-| `https://announcements-home-eb2f.62110777-860.workers.dev/overview_library` |
-| `https://user-account-check.vercel.app/login` |
+| `https://rpy2i-vz3-x5y9-qonss-01122026-hh.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form/return/` |
+| `https://rulvuko-kavmari-zermelo.pages.dev/` |
+| `https://owa.inboxadmin.org/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380` |
+| `https://owa.inboxadmin.org/secure/training/6422c2/8c5781c2-7b1e-4035-b1d7-990e269e5380/` |
+| `https://www.verification-portal-center.vercel.app/` |
+| `https://facebook-login-login.blogspot.com/` |
+| `https://www.facebook-login-login.blogspot.com/` |
+| `https://qwe-9zc.pages.dev/` |
+| `https://a.app-alrts.com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380` |
+| `https://a.app-alrts.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380` |
+| `https://ebaymclaren-austin.eventshouse.app/?waid=6bc9fd8a3e4bb14e6204274b6d87e8ac7c9bf79f48669e8cc4a18c628c255b06994daab049299b4f3731e658f24e2ed0cb77601977abb84b7d3e262b59227596MTX6o%2FOTKSyB7cy%2FCWY3t5cyxPxaScFSYSdfCeXgjAo%3D` |
+| `https://prevaqf-6021318891-2d6dmpnn-3202855.pages.dev/` |
+| `https://netflix-clone-nine-ashy.vercel.app/` |
+| `http://www.netflix-clone-nine-ashy.vercel.app/` |
+| `https://qdnsm-qhy-8cwf-1cw47-02-10-2026-hh.pages.dev/` |
+| `https://webmail.careerpostings.org/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380` |
+| `https://sharepoint.securefiledrives.com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380` |
+| `https://webmail.careerpostings.org/secure/training/6422c2/8c5781c2-7b1e-4035-b1d7-990e269e5380/` |
+| `https://sharepoint.securefiledrives.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380/` |
+| `https://trst-walet-en.pages.dev/` |
 
 ---
 
