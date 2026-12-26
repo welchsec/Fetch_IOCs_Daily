@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 25, 2026  
-> **Updated:** December 25, 2026 at 16:00 UTC  
+> **Date:** December 26, 2026  
+> **Updated:** December 26, 2026 at 15:22 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://rpy2i-vz3-x5y9-qonss-01122026-hh.pages.dev/appeals/submit-appeal-form/return/appeals/submit-appeal-form/return/` |
-| `https://rulvuko-kavmari-zermelo.pages.dev/` |
-| `https://owa.inboxadmin.org/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380` |
-| `https://owa.inboxadmin.org/secure/training/6422c2/8c5781c2-7b1e-4035-b1d7-990e269e5380/` |
-| `https://www.verification-portal-center.vercel.app/` |
-| `https://facebook-login-login.blogspot.com/` |
-| `https://www.facebook-login-login.blogspot.com/` |
-| `https://qwe-9zc.pages.dev/` |
-| `https://a.app-alrts.com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380` |
-| `https://a.app-alrts.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380` |
-| `https://ebaymclaren-austin.eventshouse.app/?waid=6bc9fd8a3e4bb14e6204274b6d87e8ac7c9bf79f48669e8cc4a18c628c255b06994daab049299b4f3731e658f24e2ed0cb77601977abb84b7d3e262b59227596MTX6o%2FOTKSyB7cy%2FCWY3t5cyxPxaScFSYSdfCeXgjAo%3D` |
-| `https://prevaqf-6021318891-2d6dmpnn-3202855.pages.dev/` |
-| `https://netflix-clone-nine-ashy.vercel.app/` |
-| `http://www.netflix-clone-nine-ashy.vercel.app/` |
-| `https://qdnsm-qhy-8cwf-1cw47-02-10-2026-hh.pages.dev/` |
-| `https://webmail.careerpostings.org/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380` |
-| `https://sharepoint.securefiledrives.com/education_redirect_second?8c5781c2-7b1e-4035-b1d7-990e269e5380` |
-| `https://webmail.careerpostings.org/secure/training/6422c2/8c5781c2-7b1e-4035-b1d7-990e269e5380/` |
-| `https://sharepoint.securefiledrives.com/education_redirect_second/8c5781c2-7b1e-4035-b1d7-990e269e5380/` |
-| `https://trst-walet-en.pages.dev/` |
+| `https://rewardsttkbrl.cc/` |
+| `https://amit310720.github.io/spotify-clone` |
+| `http://verication-casefb281826.vercel.app/` |
+| `http://investigate-record-48de.s3348.workers.dev/` |
+| `https://www.roblox.com.pt/games/84818699017739/Weird-Neko-Game?privateServerLinkCode=06713340521095578656367400665464` |
+| `https://www.chat-whatsapp-verif.vercel.app/` |
+| `https://sites.google.com/view/agri-kvs/accueil/` |
+| `https://www.roblox.ly/users/6367474818/profile` |
+| `https://mlogenkucon.webflow.io/` |
+| `https://debank-hq.github.io/` |
+| `https://zulkelo-velkari-kervmari.pages.dev/` |
+| `https://yphvfegx-flcvwajn-nkmyxsm-es3j3y6gs2.pages.dev/` |
+| `https://vybkej9n5x-5219309928-aiktbahzkq-fykukkvhpwyf-qkyksfqz.pages.dev/` |
+| `https://vjakqhbuouse-441289916-vwpituyl-gwvs92eqqz4.pages.dev/` |
+| `https://umlaxqpu-d4tqufoir4-14feoy2-qjboogfry.pages.dev/` |
+| `http://www.netflix-clone-ten-xi-99.vercel.app/` |
+| `https://r7vxn2hpt7-666811059-izxteoy7-wpvilphtkk.pages.dev/` |
+| `https://www.roblox.com.pt/games/93404595203104/Urban-Education-V4?privateServerLinkCode=06713340521095578656367400665464` |
+| `http://account.asasbafsddsfa.pro/` |
+| `https://kprlpj6elzpt-ce6appcy-66781531-xulfpjabzoqg.pages.dev/` |
 
 ---
 
