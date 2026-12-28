@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 27, 2026  
-> **Updated:** December 27, 2026 at 15:44 UTC  
+> **Date:** December 28, 2026  
+> **Updated:** December 28, 2026 at 19:29 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://webapp--trezor.gitbook.io/us` |
-| `https://webapp--trezor.gitbook.io/` |
-| `https://www.roblox.com.ps/communities/9229674342/unset#!/about` |
-| `https://mavzari-velkari-dorkelo.pages.dev/` |
-| `https://judy500amazon1230dailyshopperus.pages.dev/` |
-| `https://kavmari-dorkelo-cu12.pages.dev/` |
-| `https://bench-login.pages.dev/catalog` |
-| `https://roblox-login-page.pages.dev/charts` |
-| `https://roblox-login-page.pages.dev/catalog` |
-| `https://bench-login.pages.dev/charts` |
-| `http://dazlori-kervzani-rulmelo.pages.dev/` |
-| `https://funil-bonus-es-650fc65a.pages.dev/` |
-| `https://e-afit-001col.iceiy.com/` |
-| `https://aramex.track-ej.com/` |
-| `https://fedex-consignment.onrender.com/` |
-| `https://spectdtdyr.weebly.com/` |
-| `https://trustwallet.com-acc.cc/` |
-| `http://welcome-metmsk-cd-cdn.typedream.app/` |
-| `https://www.roblox.com.gr/users/784201140219/profile` |
-| `https://www.verificacionlogin.vercel.app/` |
+| `https://liveoffice.framer.website/` |
+| `https://u.gy/cV8G72` |
+| `https://www.roblox.com.ss/games/125466848790058/UPDFur-Infection-Lite-VR?privateServerLinkCode=67290872946242764815068724158716` |
+| `http://ilgixpromo.github.io/Promo/` |
+| `http://connectw.com.au/Adobe/MyChart/` |
+| `http://nz9qr-7eu-3mfc-0kefj-15-11-2026-aa.pages.dev/` |
+| `https://login.yahoo.com.tlmco.org/config/login?.src=ym&.intl=us&.lang=en-US&.done=https%3A%2F%2Fmail.yahoo.com.tlmco.org%2F` |
+| `https://login.tlmco.org/` |
+| `https://wangyebandevvvv.vip/` |
+| `https://support-coinbase-help.vercel.app/` |
+| `https://www.facebooklogin21.blogspot.com/` |
+| `https://ciagenesis.com.br/praha/16309fa1e83339c48668/ras1.php` |
+| `http://help-istore.info/J4L` |
+| `http://proflle-jutsu.com/` |
+| `https://www.roblox.com.ss/games/121142713715926/Boys-And-Girls-Beach-Roleplay-RP?privateServerLinkCode=67290872946242764815068724158716` |
+| `https://u.gy/Nx3Moi` |
+| `https://traction-thermal-desorption-bioreme.vercel.app/` |
+| `https://io-en-com-trezo.pages.dev/robots.txt` |
+| `http://connexion-orange-fr.weebly.com/` |
+| `https://www.facebookloginguidance.blogspot.com/` |
 
 ---
 
