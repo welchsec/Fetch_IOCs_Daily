@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 28, 2026  
-> **Updated:** December 28, 2026 at 19:29 UTC  
+> **Date:** December 29, 2026  
+> **Updated:** December 29, 2026 at 16:49 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://liveoffice.framer.website/` |
-| `https://u.gy/cV8G72` |
-| `https://www.roblox.com.ss/games/125466848790058/UPDFur-Infection-Lite-VR?privateServerLinkCode=67290872946242764815068724158716` |
-| `http://ilgixpromo.github.io/Promo/` |
-| `http://connectw.com.au/Adobe/MyChart/` |
-| `http://nz9qr-7eu-3mfc-0kefj-15-11-2026-aa.pages.dev/` |
-| `https://login.yahoo.com.tlmco.org/config/login?.src=ym&.intl=us&.lang=en-US&.done=https%3A%2F%2Fmail.yahoo.com.tlmco.org%2F` |
-| `https://login.tlmco.org/` |
-| `https://wangyebandevvvv.vip/` |
-| `https://support-coinbase-help.vercel.app/` |
-| `https://www.facebooklogin21.blogspot.com/` |
-| `https://ciagenesis.com.br/praha/16309fa1e83339c48668/ras1.php` |
-| `http://help-istore.info/J4L` |
-| `http://proflle-jutsu.com/` |
-| `https://www.roblox.com.ss/games/121142713715926/Boys-And-Girls-Beach-Roleplay-RP?privateServerLinkCode=67290872946242764815068724158716` |
-| `https://u.gy/Nx3Moi` |
-| `https://traction-thermal-desorption-bioreme.vercel.app/` |
-| `https://io-en-com-trezo.pages.dev/robots.txt` |
-| `http://connexion-orange-fr.weebly.com/` |
-| `https://www.facebookloginguidance.blogspot.com/` |
+| `https://register-facebook.blogspot.com/` |
+| `http://kavzari-mavdoro-zulkelo.pages.dev/` |
+| `https://rulmuko-zavkari-zermari.pages.dev/` |
+| `http://dorkari-zavkari-kervmuko.pages.dev/` |
+| `https://raqfeni-mpt-vuzqaro-p4d8ka71.pages.dev/` |
+| `https://zavluko-zermari-kavdani.pages.dev/` |
+| `http://zermuko-mavdani-rulmari.pages.dev/` |
+| `https://projectfam5.vercel.app/` |
+| `http://www.bybit-beta.vercel.app/` |
+| `https://asatcoltesend.best/newup/Caisseauthenagri00/` |
+| `https://facebook-2025.blogspot.com/` |
+| `https://www.facebook-2025.blogspot.com/` |
+| `https://docuworkspace.nz/?r=1c576b17-ad1f-4bd2-ae14-01dd9d88c47e&rg=eu` |
+| `http://todosobreinstagram.blogspot.com/` |
+| `http://www.todosobreinstagram.blogspot.com/` |
+| `https://ladger-liv-dessktop-en.pages.dev/ledger%20form/` |
+| `https://blainebrasseur-cubuvia.pages.dev/help/contact/81208909118546appeals/` |
+| `https://blainebrasseur-cubuvia.pages.dev/help/contact/473620788554843appeals/submit-appeal-form/return/` |
+| `https://asureindirect.blogspot.com/` |
+| `https://www.asureindirect.blogspot.com/` |
 
 ---
 
