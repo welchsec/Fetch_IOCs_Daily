@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 29, 2026  
-> **Updated:** December 29, 2026 at 16:49 UTC  
+> **Date:** December 30, 2026  
+> **Updated:** December 30, 2026 at 16:38 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://register-facebook.blogspot.com/` |
-| `http://kavzari-mavdoro-zulkelo.pages.dev/` |
-| `https://rulmuko-zavkari-zermari.pages.dev/` |
-| `http://dorkari-zavkari-kervmuko.pages.dev/` |
-| `https://raqfeni-mpt-vuzqaro-p4d8ka71.pages.dev/` |
-| `https://zavluko-zermari-kavdani.pages.dev/` |
-| `http://zermuko-mavdani-rulmari.pages.dev/` |
-| `https://projectfam5.vercel.app/` |
-| `http://www.bybit-beta.vercel.app/` |
-| `https://asatcoltesend.best/newup/Caisseauthenagri00/` |
-| `https://facebook-2025.blogspot.com/` |
-| `https://www.facebook-2025.blogspot.com/` |
-| `https://docuworkspace.nz/?r=1c576b17-ad1f-4bd2-ae14-01dd9d88c47e&rg=eu` |
-| `http://todosobreinstagram.blogspot.com/` |
-| `http://www.todosobreinstagram.blogspot.com/` |
-| `https://ladger-liv-dessktop-en.pages.dev/ledger%20form/` |
-| `https://blainebrasseur-cubuvia.pages.dev/help/contact/81208909118546appeals/` |
-| `https://blainebrasseur-cubuvia.pages.dev/help/contact/473620788554843appeals/submit-appeal-form/return/` |
-| `https://asureindirect.blogspot.com/` |
-| `https://www.asureindirect.blogspot.com/` |
+| `https://hashycp0.vercel.app/` |
+| `http://ivana-familya.blogspot.com/?m=1` |
+| `https://gamma.s3-website.fr-par.scw.cloud/` |
+| `https://www.supportglobaltechdriver.com/` |
+| `http://dazkari-zulkari-velzani.pages.dev/` |
+| `https://velmuko-ruldani-zermari.pages.dev/` |
+| `http://ruldoro-zulkari-zermelo.pages.dev/` |
+| `http://kavdoro-zulkari-dazvuko.pages.dev/` |
+| `http://zulkari-velmuko-dorkelo.pages.dev/` |
+| `https://kervmuko-zavzani-mavdoro.pages.dev/` |
+| `https://zermelo-velmuko-kavzani.pages.dev/` |
+| `https://mavdoro-zulkelo-kavzani.pages.dev/` |
+| `http://mavzari-rulmari-kervdoro.pages.dev/` |
+| `https://zulkari-mavzelo-dazmuko.pages.dev/` |
+| `https://rulmelo-zavdoro-kervzani.pages.dev/` |
+| `https://mavluko-kavzani-zulkari.pages.dev/` |
+| `https://zavkari-kavdoro-rulmari.pages.dev/` |
+| `https://zermuko-dazkari-velmari-7s8.pages.dev/` |
+| `http://mavzari-rulmelo-kavzelo.pages.dev/` |
+| `https://velmari-dazmuko-rulmelo.pages.dev/` |
 
 ---
 
