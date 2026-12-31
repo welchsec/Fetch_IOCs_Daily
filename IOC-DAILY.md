@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 30, 2026  
-> **Updated:** December 30, 2026 at 16:38 UTC  
+> **Date:** December 31, 2026  
+> **Updated:** December 31, 2026 at 16:49 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://hashycp0.vercel.app/` |
-| `http://ivana-familya.blogspot.com/?m=1` |
-| `https://gamma.s3-website.fr-par.scw.cloud/` |
-| `https://www.supportglobaltechdriver.com/` |
-| `http://dazkari-zulkari-velzani.pages.dev/` |
-| `https://velmuko-ruldani-zermari.pages.dev/` |
-| `http://ruldoro-zulkari-zermelo.pages.dev/` |
-| `http://kavdoro-zulkari-dazvuko.pages.dev/` |
-| `http://zulkari-velmuko-dorkelo.pages.dev/` |
-| `https://kervmuko-zavzani-mavdoro.pages.dev/` |
-| `https://zermelo-velmuko-kavzani.pages.dev/` |
-| `https://mavdoro-zulkelo-kavzani.pages.dev/` |
-| `http://mavzari-rulmari-kervdoro.pages.dev/` |
-| `https://zulkari-mavzelo-dazmuko.pages.dev/` |
-| `https://rulmelo-zavdoro-kervzani.pages.dev/` |
-| `https://mavluko-kavzani-zulkari.pages.dev/` |
-| `https://zavkari-kavdoro-rulmari.pages.dev/` |
-| `https://zermuko-dazkari-velmari-7s8.pages.dev/` |
-| `http://mavzari-rulmelo-kavzelo.pages.dev/` |
-| `https://velmari-dazmuko-rulmelo.pages.dev/` |
+| `https://booking-clone-lilac.vercel.app/` |
+| `http://booking-dotcom.netlify.app/` |
+| `https://sobootelstwebmaiaisyncc.framer.wiki/` |
+| `https://tinyurl.com/56Tnn8u` |
+| `https://incredible-desenrola.netlify.app/` |
+| `http://www.logininstagram.vercel.app/` |
+| `https://instaaclone.vercel.app/` |
+| `https://logininstagram.vercel.app/` |
+| `http://ljmu6tlinlvjpcni719.vercel.app/hgfjmw45etrhsb.html` |
+| `https://www.congenial-booking-com.vercel.app/` |
+| `http://www.facebook-in.blogspot.com/` |
+| `https://authentication.ms/E.NQKDbM7J2n0d?/VGhlIG5leHQgZ2VuZXJhdGlvbiBvZiBzZWN1cml0eSBhd2FyZW5lc3MgaXMgZGVzaWduZWQgZm9yIGVtcGxveWVlcyBhbmQgYnVpbHQgZm9yIGVudGVycHJpc2VzLiBPdXIgaW5kdXN0cnktbGVhZGluZyByZXN1bHRzIGFyZSBwb3dlcmVkIGJ5IGNvZ25pdGl2ZSBhdXRvbWF0aW9uLg` |
+| `http://m0ipw-k0n-st1i-ah1hj-07122026-aa.pages.dev/` |
+| `https://certificate.web-index.info/crs/verifycertificate.php?id=MTczMw==` |
+| `https://platforms-suiteapp.systeme.io/start` |
+| `https://www.facebookbfacebook.blogspot.com/` |
+| `https://manjeet-yadav-07.github.io/Spotify-Clone/` |
+| `http://bncpersonas.vercel.app/` |
+| `https://www.ehay.item.dis-labs.com/` |
+| `https://www.roblox.com.et/communities/3869778285/beans-33` |
 
 ---
 
