@@ -1,7 +1,7 @@
 # 🛡️ Daily IOC List
 
-> **Date:** December 31, 2026  
-> **Updated:** December 31, 2026 at 16:49 UTC  
+> **Date:** January 01, 2027  
+> **Updated:** January 01, 2027 at 16:57 UTC  
 > **Sources:** abuse.ch Feodo Tracker | URLhaus | MalwareBazaar | OpenPhish
 
 ---
@@ -46,26 +46,26 @@ _No data retrieved._
 
 | URL |
 |---|
-| `https://booking-clone-lilac.vercel.app/` |
-| `http://booking-dotcom.netlify.app/` |
-| `https://sobootelstwebmaiaisyncc.framer.wiki/` |
-| `https://tinyurl.com/56Tnn8u` |
-| `https://incredible-desenrola.netlify.app/` |
-| `http://www.logininstagram.vercel.app/` |
-| `https://instaaclone.vercel.app/` |
-| `https://logininstagram.vercel.app/` |
-| `http://ljmu6tlinlvjpcni719.vercel.app/hgfjmw45etrhsb.html` |
-| `https://www.congenial-booking-com.vercel.app/` |
-| `http://www.facebook-in.blogspot.com/` |
-| `https://authentication.ms/E.NQKDbM7J2n0d?/VGhlIG5leHQgZ2VuZXJhdGlvbiBvZiBzZWN1cml0eSBhd2FyZW5lc3MgaXMgZGVzaWduZWQgZm9yIGVtcGxveWVlcyBhbmQgYnVpbHQgZm9yIGVudGVycHJpc2VzLiBPdXIgaW5kdXN0cnktbGVhZGluZyByZXN1bHRzIGFyZSBwb3dlcmVkIGJ5IGNvZ25pdGl2ZSBhdXRvbWF0aW9uLg` |
-| `http://m0ipw-k0n-st1i-ah1hj-07122026-aa.pages.dev/` |
-| `https://certificate.web-index.info/crs/verifycertificate.php?id=MTczMw==` |
-| `https://platforms-suiteapp.systeme.io/start` |
-| `https://www.facebookbfacebook.blogspot.com/` |
-| `https://manjeet-yadav-07.github.io/Spotify-Clone/` |
-| `http://bncpersonas.vercel.app/` |
-| `https://www.ehay.item.dis-labs.com/` |
-| `https://www.roblox.com.et/communities/3869778285/beans-33` |
+| `https://opts.trave-ling.com/` |
+| `https://ayushkeshari07.github.io/Music-Streaming-Web-Player-UI/` |
+| `https://wwwl-roblox.com/login?returlUrl=600072954` |
+| `https://velzari-ruldoro-dazmari.pages.dev/` |
+| `https://doc-trzzr-en-us-cdn.gitbook.io/` |
+| `https://fake-facebook.blogspot.com/` |
+| `https://www.fake-facebook.blogspot.com/` |
+| `http://gemini-balance.475500.xyz/` |
+| `https://allegrolokalnie.pl-oferta91330672.icu/oferta/msi-rtx-3060-gaming-trio-z-12gb-zadbana/99858` |
+| `http://www.intu-qba.website/` |
+| `https://www.roblox.com.gr/games/2753915549/FREE-Blox-Fruits?privateServerLinkCode=73605034517864222714946083991210` |
+| `http://shwta.com/` |
+| `http://js-1-2.cc/` |
+| `https://imtokens.site/` |
+| `https://netflix-2.vercel.app/signin` |
+| `https://metamask-docs-git-feat-branding-consensys-ddffed67.vercel.app/` |
+| `http://uphold-cdn-eng.pages.dev/connection-glass` |
+| `https://check-multi-99345.pages.dev/help/contact/368781454794817/appeals/submit-appeal-form/return` |
+| `https://choose-dufreneclay.pages.dev/help/contact/48317220817044appeals/submit-appeal-formappeals/submit-appeal-form/return/` |
+| `https://putulmahato8210-stack.github.io/Netflix/` |
 
 ---
 
